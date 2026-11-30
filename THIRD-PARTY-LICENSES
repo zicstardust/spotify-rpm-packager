@@ -1,0 +1,105 @@
+# Third-Party Software and Licenses
+
+This document identifies third-party software and components that may be used, installed, or referenced by Spotify RPM Packager.
+
+The licenses listed here apply only to their respective components. They do not change, replace, or extend the licenses applicable to this project's original source code.
+
+## 1. Spotify Client
+
+**Copyright:** Spotify AB and/or its licensors  
+**License:** Proprietary software  
+**Website:** https://www.spotify.com/
+
+The Spotify desktop client is proprietary software and is NOT part of this project's source-code license.
+
+Spotify RPM Packager does not claim ownership of the Spotify client or any associated intellectual property.
+
+The Spotify client must be used in accordance with the terms and conditions established by Spotify.
+
+No rights to redistribute, sublicense, modify, or commercially exploit Spotify software are granted by this project.
+
+## 2. FFmpeg
+
+**Project:** FFmpeg  
+**Website:** https://ffmpeg.org/  
+**Source code:** https://git.ffmpeg.org/ffmpeg.git
+
+FFmpeg is a multimedia framework that may be used by the generated Spotify RPM package to provide local media playback support.
+
+FFmpeg is licensed under LGPL and/or GPL, depending on the version, configuration, and components used.
+
+The applicable license for a particular FFmpeg build must be determined from the exact upstream version and build configuration.
+
+For more information:
+
+- https://ffmpeg.org/legal.html
+- https://ffmpeg.org/doxygen/trunk/md_LICENSE.html
+
+This project does not claim ownership of FFmpeg or its associated components.
+
+## 3. Linux Distribution Packages
+
+The container environment uses packages provided by AlmaLinux, EPEL, and their respective upstream projects.
+
+The Docker build configuration references the following packages:
+
+- AlmaLinux Base Image
+- EPEL
+- desktop-file-utils
+- Python 3
+- GNU Make
+- RPM Build
+- RPM Development Tools
+- GNU Binutils
+- GTK Update Icon Cache
+- util-linux
+- NGINX
+- createrepo_c
+- GnuPG
+- RPM Sign
+- Apache HTTP Server Tools
+- Mock
+- jq
+- Squashfs Tools
+
+These components are distributed under their respective upstream licenses.
+
+The applicable license and copyright information should be obtained from the corresponding package metadata and upstream project documentation for the exact versions installed.
+
+Useful references:
+
+- AlmaLinux: https://almalinux.org/
+- EPEL: https://docs.fedoraproject.org/en-US/epel/
+- GNU: https://www.gnu.org/licenses/
+- Python: https://docs.python.org/3/license.html
+- NGINX: https://nginx.org/LICENSE
+- jq: https://github.com/jqlang/jq
+- RPM: https://rpm.org/
+
+## 4. Third-Party License Compliance
+
+Each third-party component remains subject to its own license terms.
+
+Where applicable, users and distributors are responsible for complying with the relevant license obligations, including:
+
+- Retaining copyright notices.
+- Providing applicable license texts.
+- Providing source code or corresponding source-code offers when required.
+- Preserving attribution and notices.
+- Complying with redistribution and modification requirements.
+
+The presence of a component in this project does not imply endorsement, affiliation, or sponsorship by its respective copyright holder.
+
+## 5. Scope of This Document
+
+This document is informational and does not constitute a complete license inventory of every possible dependency, generated package, or runtime environment.
+
+The exact components and licenses may vary according to the software versions, distribution repositories, build configuration, and user environment.
+
+For authoritative licensing information, consult the original upstream project and the license metadata distributed with each component.
+
+## 6. No Additional Rights Granted
+
+Nothing in this document grants any additional rights to third-party software, trademarks, copyrighted materials, or proprietary components.
+
+All rights not expressly granted by the respective copyright holders are reserved by those holders.
