@@ -76,7 +76,7 @@ Useful references:
 - jq: https://github.com/jqlang/jq
 - RPM: https://rpm.org/
 
-## 4. Third-Party License Compliance
+4. Third-Party License Compliance
 
 Each third-party component remains subject to its own license terms.
 
@@ -90,7 +90,7 @@ Where applicable, users and distributors are responsible for complying with the 
 
 The presence of a component in this project does not imply endorsement, affiliation, or sponsorship by its respective copyright holder.
 
-## 5. Scope of This Document
+5. Scope of This Document
 
 This document is informational and does not constitute a complete license inventory of every possible dependency, generated package, or runtime environment.
 
@@ -98,7 +98,7 @@ The exact components and licenses may vary according to the software versions, d
 
 For authoritative licensing information, consult the original upstream project and the license metadata distributed with each component.
 
-## 6. No Additional Rights Granted
+6. No Additional Rights Granted
 
 Nothing in this document grants any additional rights to third-party software, trademarks, copyrighted materials, or proprietary components.
 
