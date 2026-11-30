@@ -1,14 +1,14 @@
-# Third-Party Software and Licenses
+ Third-Party Software and Licenses
 
 This document identifies third-party software and components that may be used, installed, or referenced by Spotify RPM Packager.
 
 The licenses listed here apply only to their respective components. They do not change, replace, or extend the licenses applicable to this project's original source code.
 
-## 1. Spotify Client
+1. Spotify Client
 
-**Copyright:** Spotify AB and/or its licensors  
-**License:** Proprietary software  
-**Website:** https://www.spotify.com/
+Copyright: Spotify AB and/or its licensors  
+License: Proprietary software  
+Website: https://www.spotify.com/
 
 The Spotify desktop client is proprietary software and is NOT part of this project's source-code license.
 
@@ -18,11 +18,11 @@ The Spotify client must be used in accordance with the terms and conditions esta
 
 No rights to redistribute, sublicense, modify, or commercially exploit Spotify software are granted by this project.
 
-## 2. FFmpeg
+2. FFmpeg
 
-**Project:** FFmpeg  
-**Website:** https://ffmpeg.org/  
-**Source code:** https://git.ffmpeg.org/ffmpeg.git
+Project: FFmpeg  
+Website: https://ffmpeg.org/  
+Source code: https://git.ffmpeg.org/ffmpeg.git
 
 FFmpeg is a multimedia framework that may be used by the generated Spotify RPM package to provide local media playback support.
 
@@ -37,7 +37,7 @@ For more information:
 
 This project does not claim ownership of FFmpeg or its associated components.
 
-## 3. Linux Distribution Packages
+3. Linux Distribution Packages
 
 The container environment uses packages provided by AlmaLinux, EPEL, and their respective upstream projects.
 
