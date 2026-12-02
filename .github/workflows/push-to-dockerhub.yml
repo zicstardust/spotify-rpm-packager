@@ -13,7 +13,7 @@ on:
   workflow_dispatch:
 
 env:
-  PLATAFORM_ARCH: linux/amd64,linux/arm64/v8,linux/ppc64le,linux/s390x
+  PLATAFORM_ARCH: linux/amd64
   CONTAINER_REPO: ${{ vars.DOCKERHUB_USERNAME }}/${{ vars.DOCKERHUB_REPOSITORY }}
   
 jobs:

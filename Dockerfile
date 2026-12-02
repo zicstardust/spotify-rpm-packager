@@ -28,6 +28,14 @@ RUN chmod -R +x /usr/local/bin/*.sh /usr/local/bin/*.py /entrypoint.sh; \
         mock \
         jq \
         squashfs-tools; \
+    microdnf -y install --enablerepo=crb --setopt=install_weak_deps=0 --nodocs \
+        make \
+        gcc \
+        tar \
+        gzip \
+        yasm \
+        gnutls-devel \
+        diffutils;  \
     microdnf clean all; \
     rm -rf /var/cache/dnf; \
     \
@@ -36,7 +44,8 @@ RUN chmod -R +x /usr/local/bin/*.sh /usr/local/bin/*.py /entrypoint.sh; \
     groupadd -g 1000 spotify; \
     useradd -m -u 1000 -g 1000 -s /sbin/nologin spotify; \
     usermod -a -G mock spotify; \
-    mkdir -p /home/spotify/rpmbuild/{BUILD,RPMS,SOURCES,SPECS,SRPMS};
+    mkdir -p /home/spotify/rpmbuild/{BUILD,RPMS,SOURCES,SPECS,SRPMS}; \
+    mkdir -p /home/spotify/ffmpeg/{BUILD,SOURCES};
 
 COPY src/spotify-client.svg /home/spotify/
 COPY nginx/nginx.conf /etc/nginx/nginx.conf

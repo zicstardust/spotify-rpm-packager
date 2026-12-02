@@ -4,13 +4,6 @@ SPOTIFY_BRANCH=$1
 SPOTIFY_VERSION=$2
 logfile="$(getdate "log").build.SRPM.${SPOTIFY_VERSION}"
 
-#https://github.com/zicstardust/spotify-debfixes/releases
-if [ "$SPOTIFY_BRANCH" == "stable" ]; then
-    ffmpeg_spotify_release="7.1.5"
-elif [ "$SPOTIFY_BRANCH" == "testing" ]; then
-    ffmpeg_spotify_release="7.1.5"
-fi
-
 current_dir=$(pwd)
 cd /tmp
 source_file="/tmp/spotify-client_${SPOTIFY_VERSION}_amd64.${SOURCE}"
@@ -35,10 +28,10 @@ rm -Rfv spotify-client-${SPOTIFY_VERSION}/usr/share/spotify/apt-keys 2>&1 | logs
 
 #Include FFMPEG libraries
 if [[ "$BUILTIN_FFMPEG" =~ ^(1|true|True|y|Y)$ ]]; then
-    echo "$(getdate) - Add to SRPM: FFMPEG ${ffmpeg_spotify_release} libraries" 2>&1 | logs $logfile "all"
-    mkdir -pv spotify-client-${SPOTIFY_VERSION}/usr/share/spotify/ffmpeg 2>&1 | logs $logfile
-    curl -fSL "https://github.com/zicstardust/spotify-ffmpeg-libs/releases/download/v${ffmpeg_spotify_release}/spotify-ffmpeg-${ffmpeg_spotify_release}-libs-linux-x86_64.tar.gz" -o "/tmp/ffmpeg_libs.tar.gz" 2>&1 | logs $logfile
-    tar -xzvf /tmp/ffmpeg_libs.tar.gz  -C spotify-client-${SPOTIFY_VERSION}/usr/share/spotify/ffmpeg 2>&1 | logs $logfile
+    echo "$(getdate) - Add to SRPM: Build FFMPEG libraries" 2>&1 | logs $logfile "all"
+    build_ffmpeg.sh
+    mkdir -p spotify-client-${SPOTIFY_VERSION}/usr/share/spotify/ffmpeg 2>&1 | logs $logfile
+    cp -v /home/spotify/ffmpeg/BUILD/lib/* spotify-client-${SPOTIFY_VERSION}/usr/share/spotify/ffmpeg/ 2>&1 | logs $logfile
 else
     echo "$(getdate) - Skip FFMPEG libraries." 2>&1 | logs $logfile "all"
 fi
